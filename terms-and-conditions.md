@@ -5,7 +5,7 @@ title: Terms and Conditions
 
 **Terms & Conditions**  
 
-These terms and conditions apply to the ISLEBOUND: Stack Rush app for mobile devices, together with any related services operated by Manogotirestudio (collectively, the "Application"). Manogotirestudio is hereby referred to as the "Service Provider".
+These terms and conditions apply to the Scrap Stack app (previously published as ISLEBOUND: Stack Rush) for mobile devices, together with any related services operated by Manogotirestudio (collectively, the "Application"). Manogotirestudio is hereby referred to as the "Service Provider".
 
 By downloading or using the Application, you agree to these Terms and Conditions. You should read them carefully before using the Application.
 
@@ -139,7 +139,7 @@ The Service Provider may periodically update their Terms and Conditions. Therefo
 
 Previous versions of these Terms and Conditions will be maintained and made available upon request by contacting the Service Provider at mangotirestudio@gmail.com.
 
-These terms and conditions are effective as of 2026-11-12
+These terms and conditions are effective as of 2026-12-17
 
 **Contact Us**
 

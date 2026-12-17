@@ -5,7 +5,7 @@ title: Mangotire Studio
 
 **Mangotire Studio**
 
-Legal information for ISLEBOUND: Stack Rush.
+Legal information for Scrap Stack.
 
 *   [Privacy Policy](/privacy-policy)
 *   [Terms and Conditions](/terms-and-conditions)

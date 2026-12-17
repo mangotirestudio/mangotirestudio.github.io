@@ -5,7 +5,7 @@ title: Privacy Policy
 
 **Privacy Policy**
 
-This privacy policy applies to the ISLEBOUND: Stack Rush app for mobile devices, together with any related services operated by Manogotirestudio (collectively, the "Application"). Manogotirestudio is hereby referred to as the "Service Provider".
+This privacy policy applies to the Scrap Stack app (previously published as ISLEBOUND: Stack Rush) for mobile devices, together with any related services operated by Manogotirestudio (collectively, the "Application"). Manogotirestudio is hereby referred to as the "Service Provider".
 
 **Information Collection and Use**
 
@@ -15,6 +15,20 @@ The Application collects information when you download and use it. This informat
 *   The pages of the Application that you visit, the time and date of your visit, the time spent on those pages
 *   The time spent on the Application
 *   your mobile operating system you use
+
+**Advertising**
+
+The Application shows ads (rewarded video ads that you choose to watch, and full-screen ads between rounds). Ads are served through Unity LevelPlay (ironSource) and Unity Ads. To show, measure and cap ads, and to prevent fraud, these partners may collect your device's advertising ID, IP address, device model, operating system, language and approximate location (derived from the IP address), and information about the ads you see and interact with. Depending on your settings and location, ads may be personalised.
+
+You can reset your advertising ID or opt out of personalised ads at any time in your Android device settings (Settings > Google > Ads, or Settings > Privacy > Ads). Purchasing "Remove Ads" in the Application stops the full-screen ads between rounds; rewarded ads stay available as an optional choice.
+
+**In-App Purchases**
+
+In-app purchases are processed by Google Play. The Service Provider does not receive or store your payment details. The Application only receives a confirmation of the purchase from Google Play so the purchased item can be delivered and restored.
+
+**Game Progress**
+
+Your game progress and settings are stored locally on your device and are not sent to the Service Provider. Uninstalling the Application deletes this data.
 
 **Cookies and tracking technologies**
 
@@ -34,7 +48,7 @@ For a better experience while using the Application, the Service Provider may re
 
 **Third Party Access**
 
-Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
+Analytics data is sent in aggregated form to help the Service Provider improve the Application. Advertising partners receive the data described under Advertising so they can show ads. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
 
 **International Data Transfers**
 
@@ -51,7 +65,8 @@ Please note that the Application utilizes third-party services that have their o
 *   [Google Play Services](https://www.google.com/policies/privacy/)
 *   [Google Analytics for Firebase](https://firebase.google.com/support/privacy)
 *   [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
-*   [Unity](https://unity3d.com/legal/privacy-policy)
+*   [Unity (including Unity Ads and Unity LevelPlay)](https://unity.com/legal/game-player-and-app-user-privacy-policy)
+*   [ironSource](https://developers.is.com/ironsource-mobile/air/ironsource-mobile-privacy-policy/)
 
 The Service Provider may disclose User Provided and Automatically Collected Information:
 
@@ -96,7 +111,7 @@ The Service Provider may update this Privacy Policy from time to time. The Servi
 
 Previous versions of this Privacy Policy will be maintained and made available upon request by contacting the Service Provider at mangotirestudio@gmail.com.
 
-This privacy policy is effective as of 2026-11-12
+This privacy policy is effective as of 2026-12-17
 
 **Your Consent**
 
