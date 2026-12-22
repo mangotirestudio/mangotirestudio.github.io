@@ -16,11 +16,24 @@ The Application collects information when you download and use it. This informat
 *   The time spent on the Application
 *   your mobile operating system you use
 
+**Your Privacy Choice**
+
+Versions of the Application released after 22 December 2026 ask for your choice before the first game. Earlier versions do not ask; update the Application to get this choice.
+
+*   **If you allow**, our advertising partners may use your device's advertising ID to personalise ads, and Google Analytics for Firebase collects how the game is played.
+*   **If you decline**, analytics stays off, and we tell our advertising partners that you have not consented to personalised ads. You still see ads, and the partners still process the technical data needed to show them.
+
+No ads are loaded and no analytics is collected until you choose. You can change your choice at any time in the pause menu, under "Privacy". The choice is stored on your device.
+
+**Analytics**
+
+With your permission, the Application uses Google Analytics for Firebase to understand how the game is played and to improve it. This includes game events (such as runs started and finished, scores, items bought with in-game scrap, daily rewards collected), which ads were offered and watched and the revenue they earned, taps on in-app purchases and whether they were completed, and technical data such as device model, operating system, language, approximate location and an app instance identifier.
+
 **Advertising**
 
-The Application shows ads (rewarded video ads that you choose to watch, and full-screen ads between rounds). Ads are served through Unity LevelPlay (ironSource) and Unity Ads. To show, measure and cap ads, and to prevent fraud, these partners may collect your device's advertising ID, IP address, device model, operating system, language and approximate location (derived from the IP address), and information about the ads you see and interact with. Depending on your settings and location, ads may be personalised.
+The Application shows ads (rewarded video ads that you choose to watch, and full-screen ads between rounds). Ads are served through Unity LevelPlay (ironSource) and Unity Ads. To show, measure and cap ads, and to prevent fraud, these partners may collect your device's advertising ID, IP address, device model, operating system, language and approximate location (derived from the IP address), and information about the ads you see and interact with. Ads may be personalised, depending on your privacy choice and your device settings.
 
-You can reset your advertising ID or opt out of personalised ads at any time in your Android device settings (Settings > Google > Ads, or Settings > Privacy > Ads). Purchasing "Remove Ads" in the Application stops the full-screen ads between rounds; rewarded ads stay available as an optional choice.
+You can change your choice in the pause menu, under "Privacy". You can also reset your advertising ID or opt out of personalised ads at any time in your Android device settings (Settings > Google > Ads, or Settings > Privacy > Ads). Purchasing "Remove Ads" in the Application stops the full-screen ads between rounds; rewarded ads stay available as an optional choice.
 
 **In-App Purchases**
 
@@ -48,7 +61,7 @@ For a better experience while using the Application, the Service Provider may re
 
 **Third Party Access**
 
-Analytics data is sent in aggregated form to help the Service Provider improve the Application. Advertising partners receive the data described under Advertising so they can show ads. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
+If you allow analytics, Google receives the data described under Analytics to help the Service Provider improve the Application. Advertising partners receive the data described under Advertising so they can show ads. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
 
 **International Data Transfers**
 
@@ -75,6 +88,8 @@ The Service Provider may disclose User Provided and Automatically Collected Info
 *   with their trusted services providers who work on their behalf, do not have an independent use of the information the Service Provider discloses to them, and have agreed to adhere to the rules set forth in this privacy statement.
 
 **Opt-Out Rights**
+
+You can turn off analytics and personalised ads at any time in the pause menu, under "Privacy".
 
 You can stop further collection of information from your mobile device by uninstalling the Application. Uninstalling will stop the Application from collecting data from your device, but it does not automatically delete information that has already been transmitted to the Service Provider or to third parties.
 
@@ -111,7 +126,7 @@ The Service Provider may update this Privacy Policy from time to time. The Servi
 
 Previous versions of this Privacy Policy will be maintained and made available upon request by contacting the Service Provider at mangotirestudio@gmail.com.
 
-This privacy policy is effective as of 2026-12-17
+This privacy policy is effective as of 2026-12-22
 
 **Your Consent**
 
