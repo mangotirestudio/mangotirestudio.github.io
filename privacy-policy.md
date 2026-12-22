@@ -18,16 +18,16 @@ The Application collects information when you download and use it. This informat
 
 **Your Privacy Choice**
 
-Versions of the Application released after 22 December 2026 ask for your choice before the first game. Earlier versions do not ask; update the Application to get this choice.
+Versions of the Application released after 22 December 2026 ask for your choice before the first game. Earlier versions do not ask: in them, Google Analytics for Firebase automatically collects basic usage and device data, and ads may be personalised according to your device settings. Update the Application to get this choice.
 
 *   **If you allow**, our advertising partners may use your device's advertising ID to personalise ads, and Google Analytics for Firebase collects how the game is played.
 *   **If you decline**, analytics stays off, and we tell our advertising partners that you have not consented to personalised ads. You still see ads, and the partners still process the technical data needed to show them.
 
-No ads are loaded and no analytics is collected until you choose. You can change your choice at any time in the pause menu, under "Privacy". The choice is stored on your device.
+In versions that ask, no ads are loaded and no analytics is collected until you choose. You can change your choice at any time in the pause menu, under "Privacy". The choice is stored on your device.
 
 **Analytics**
 
-With your permission, the Application uses Google Analytics for Firebase to understand how the game is played and to improve it. This includes game events (such as runs started and finished, scores, items bought with in-game scrap, daily rewards collected), which ads were offered and watched and the revenue they earned, taps on in-app purchases and whether they were completed, and technical data such as device model, operating system, language, approximate location and an app instance identifier.
+With your permission (in versions that ask for it), the Application uses Google Analytics for Firebase to understand how the game is played and to improve it. This includes game events (such as runs started and finished, scores, items bought with in-game scrap, daily rewards collected), which ads were offered and watched and the revenue they earned, taps on in-app purchases and whether they were completed, and technical data such as device model, operating system, language, approximate location and an app instance identifier.
 
 **Advertising**
 
@@ -61,7 +61,7 @@ For a better experience while using the Application, the Service Provider may re
 
 **Third Party Access**
 
-If you allow analytics, Google receives the data described under Analytics to help the Service Provider improve the Application. Advertising partners receive the data described under Advertising so they can show ads. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
+Where analytics is on, Google receives the data described under Analytics to help the Service Provider improve the Application. Advertising partners receive the data described under Advertising so they can show ads. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
 
 **International Data Transfers**
 
