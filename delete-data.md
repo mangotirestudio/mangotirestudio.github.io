@@ -7,7 +7,7 @@ title: Delete your data
 
 Scrap Stack has no user accounts. Your game progress is stored only on your device, and uninstalling the game deletes it.
 
-The game's analytics (Google Analytics for Firebase) and ad partners (Unity LevelPlay / ironSource and Unity Ads) may hold data linked to your device's advertising ID or app instance ID.
+The game's analytics (Google Analytics for Firebase) and ad partners (Google AdMob, Unity LevelPlay / ironSource and Unity Ads) may hold data linked to your device's advertising ID or app instance ID.
 
 **To request deletion:**
 

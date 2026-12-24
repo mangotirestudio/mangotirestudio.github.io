@@ -23,6 +23,8 @@ Versions of the Application released after 22 December 2026 ask for your choice 
 *   **If you allow**, our advertising partners may use your device's advertising ID to personalise ads, and Google Analytics for Firebase collects how the game is played.
 *   **If you decline**, analytics stays off, and we tell our advertising partners that you have not consented to personalised ads. You still see ads, and the partners still process the technical data needed to show them.
 
+From version 1.1.2, players in the European Economic Area, the UK and Switzerland also see Google's consent form. There, that form decides how ads may use your data and which partners may receive it, and the Application's own question covers analytics only.
+
 In versions that ask, no ads are loaded and no analytics is collected until you choose. You can change your choice at any time in the pause menu, under "Privacy". The choice is stored on your device.
 
 **Analytics**
@@ -31,7 +33,7 @@ With your permission (in versions that ask for it), the Application uses Google 
 
 **Advertising**
 
-The Application shows ads (rewarded video ads that you choose to watch, and full-screen ads between rounds). Ads are served through Unity LevelPlay (ironSource) and Unity Ads. To show, measure and cap ads, and to prevent fraud, these partners may collect your device's advertising ID, IP address, device model, operating system, language and approximate location (derived from the IP address), and information about the ads you see and interact with. Ads may be personalised, depending on your privacy choice and your device settings.
+The Application shows ads (rewarded video ads that you choose to watch, and full-screen ads between rounds). Ads are served through Unity LevelPlay (ironSource), Unity Ads and, from version 1.1.2, Google AdMob. Google AdMob and Unity LevelPlay may in turn pass ad requests to other advertising companies; in the regions where Google's consent form is shown, it lists them. To show, measure and cap ads, and to prevent fraud, these partners may collect your device's advertising ID, IP address, device model, operating system, language and approximate location (derived from the IP address), and information about the ads you see and interact with. Ads may be personalised, depending on your privacy choice and your device settings.
 
 You can change your choice in the pause menu, under "Privacy". You can also reset your advertising ID or opt out of personalised ads at any time in your Android device settings (Settings > Google > Ads, or Settings > Privacy > Ads). Purchasing "Remove Ads" in the Application stops the full-screen ads between rounds; rewarded ads stay available as an optional choice.
 
@@ -76,6 +78,7 @@ Data protection laws in other countries may differ from those in your jurisdicti
 Please note that the Application utilizes third-party services that have their own Privacy Policy about handling data. Below are the links to the Privacy Policy of the third-party service providers used by the Application:
 
 *   [Google Play Services](https://www.google.com/policies/privacy/)
+*   [Google AdMob](https://policies.google.com/technologies/partner-sites)
 *   [Google Analytics for Firebase](https://firebase.google.com/support/privacy)
 *   [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
 *   [Unity (including Unity Ads and Unity LevelPlay)](https://unity.com/legal/game-player-and-app-user-privacy-policy)
@@ -126,7 +129,7 @@ The Service Provider may update this Privacy Policy from time to time. The Servi
 
 Previous versions of this Privacy Policy will be maintained and made available upon request by contacting the Service Provider at mangotirestudio@gmail.com.
 
-This privacy policy is effective as of 2026-12-22
+This privacy policy is effective as of 2026-12-24
 
 **Your Consent**
 
