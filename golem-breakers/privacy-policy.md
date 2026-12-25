@@ -11,6 +11,8 @@ This privacy policy applies to the Golem Breakers app for mobile devices, togeth
 
 On first launch the Application asks whether the Service Provider and its partners may use your device's advertising ID and play statistics for personalised ads and analytics. Nothing is sent for these purposes before you answer. You can change your answer at any time in the game: tap your portrait in the cave, then "Privacy".
 
+In the European Economic Area, the United Kingdom and Switzerland, Google's consent form asks about ads first, and the Application's own question then covers only play statistics. You can reopen Google's form with "Ad choices" in the same settings.
+
 *   If you **allow** it, analytics is switched on and ads may be personalised.
 *   If you **don't allow** it, analytics stays off and ads are requested without personalisation. The game and all rewards stay the same.
 
@@ -25,7 +27,7 @@ The Application uses Google Analytics for Firebase to understand how the game is
 
 **Advertising**
 
-The Application only shows rewarded video ads: they play when you choose to watch one for a reward. There are no forced ads. Ads are served through Unity LevelPlay (ironSource) and Unity Ads. To show, measure and cap ads, and to prevent fraud, these partners may collect your device's advertising ID, IP address, device model, operating system, language and approximate location (derived from the IP address), and information about the ads you see and interact with. Ads are only personalised if you allowed it.
+The Application only shows rewarded video ads: they play when you choose to watch one for a reward. There are no forced ads. Ads are served through Unity LevelPlay (ironSource), Unity Ads and Google AdMob. To show, measure and cap ads, and to prevent fraud, these partners may collect your device's advertising ID, IP address, device model, operating system, language and approximate location (derived from the IP address), and information about the ads you see and interact with. Ads are only personalised if you allowed it.
 
 You can reset or delete your advertising ID at any time in your Android device settings (Settings > Google > Ads, or Settings > Privacy > Ads).
 
@@ -71,6 +73,7 @@ Please note that the Application utilizes third-party services that have their o
 
 *   [Google Play Services](https://www.google.com/policies/privacy/)
 *   [Google Analytics for Firebase](https://firebase.google.com/support/privacy)
+*   [Google AdMob](https://support.google.com/admob/answer/6128543)
 *   [Unity (including Unity Ads and Unity LevelPlay)](https://unity.com/legal/game-player-and-app-user-privacy-policy)
 *   [ironSource](https://developers.is.com/ironsource-mobile/air/ironsource-mobile-privacy-policy/)
 
@@ -117,7 +120,7 @@ The Service Provider may update this Privacy Policy from time to time. The Servi
 
 Previous versions of this Privacy Policy will be maintained and made available upon request by contacting the Service Provider at mangotirestudio@gmail.com.
 
-This privacy policy is effective as of 2026-12-19
+This privacy policy is effective as of 2026-12-25
 
 **Your Consent**
 
